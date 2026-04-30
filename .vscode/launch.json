@@ -1,0 +1,140 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET Launch PrefixSum",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build PrefixSum",
+      "program": "${workspaceFolder}/PrefixSum/bin/Debug/net10.0/PrefixSum.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/PrefixSum",
+      "stopAtEntry": false,
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug PrefixSum1D",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build PrefixSum",
+      "program": "${workspaceFolder}/PrefixSum/bin/Debug/net10.0/PrefixSum.dll",
+      "args": [
+        "--example",
+        "1"
+      ],
+      "cwd": "${workspaceFolder}/PrefixSum",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "Debug PrefixSum2D",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build PrefixSum",
+      "program": "${workspaceFolder}/PrefixSum/bin/Debug/net10.0/PrefixSum.dll",
+      "args": [
+        "--example",
+        "2"
+      ],
+      "cwd": "${workspaceFolder}/PrefixSum",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "Debug DifferenceArray",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build PrefixSum",
+      "program": "${workspaceFolder}/PrefixSum/bin/Debug/net10.0/PrefixSum.dll",
+      "args": [
+        "--example",
+        "3"
+      ],
+      "cwd": "${workspaceFolder}/PrefixSum",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "Debug SubarraySumEqualsK",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build PrefixSum",
+      "program": "${workspaceFolder}/PrefixSum/bin/Debug/net10.0/PrefixSum.dll",
+      "args": [
+        "--example",
+        "4"
+      ],
+      "cwd": "${workspaceFolder}/PrefixSum",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "Debug XorPrefix",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build PrefixSum",
+      "program": "${workspaceFolder}/PrefixSum/bin/Debug/net10.0/PrefixSum.dll",
+      "args": [
+        "--example",
+        "5"
+      ],
+      "cwd": "${workspaceFolder}/PrefixSum",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "Debug PrefixMod",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build PrefixSum",
+      "program": "${workspaceFolder}/PrefixSum/bin/Debug/net10.0/PrefixSum.dll",
+      "args": [
+        "--example",
+        "6"
+      ],
+      "cwd": "${workspaceFolder}/PrefixSum",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "Debug BenchmarkDemo",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build PrefixSum",
+      "program": "${workspaceFolder}/PrefixSum/bin/Debug/net10.0/PrefixSum.dll",
+      "args": [
+        "--example",
+        "7"
+      ],
+      "cwd": "${workspaceFolder}/PrefixSum",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "Debug Interactive Menu",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build PrefixSum",
+      "program": "${workspaceFolder}/PrefixSum/bin/Debug/net10.0/PrefixSum.dll",
+      "args": [
+        "--menu"
+      ],
+      "cwd": "${workspaceFolder}/PrefixSum",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    }
+  ]
+}
